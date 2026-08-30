@@ -1,0 +1,11 @@
+{
+  "name": "吉动雨天上课路",
+  "short_name": "雨天上课路",
+  "description": "在大雨里躲开积水，赶在迟到前到教室。",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111b",
+  "theme_color": "#08141f",
+  "icons": []
+}
